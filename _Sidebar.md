@@ -1,4 +1,4 @@
-### [Home](https://github.com/S204-Inatel-2022-1/someones-treasure/wiki)
+### [Home](https://github.com/bio353/someones-treasure/wiki)
 
 ### Use Cases
 
